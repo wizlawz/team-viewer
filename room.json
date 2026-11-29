@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-29T12:52:24Z",
+ "generated_at_utc": "2026-11-29T13:09:03Z",
  "room": "the-room",
  "participants": [
   {
@@ -36,7 +36,7 @@
     "read",
     "reply"
    ],
-   "connection": "browser-carried \u2014 not independently connected"
+   "connection": "browser-carried — not independently connected"
   }
  ],
  "messages": [
