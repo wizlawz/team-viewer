@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-29T19:23:11Z",
+ "generated_at_utc": "2026-11-29T19:30:34Z",
  "room": "the-room",
  "participants": [
   {"name": "chris", "permissions": ["read", "reply", "wake", "approve"], "connection": "local"},
